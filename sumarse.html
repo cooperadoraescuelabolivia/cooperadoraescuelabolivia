@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anotate como colaborador/a para participar en proyectos o acercar ideas y propuestas para la escuela.">
+  <meta name="theme-color" content="#c62828">
+  <title>Sumarse a colaborar | Cooperadora Escuela Bolivia N°610</title>
+  <link rel="icon" href="assets/img/logo-cooperadora.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Inicio, Asociación Cooperadora Escuela Bolivia N°610">
+        <img src="assets/img/logo-cooperadora.jpg" alt="Logo de la Asociación Cooperadora de la Escuela Bolivia N°610" width="58" height="58">
+        <span class="brand-text">
+          <span class="brand-kicker">Escuela Bolivia N°610</span>
+          <span class="brand-name">Asociación Cooperadora</span>
+          <span class="brand-sub">Rosario, Santa Fe, Argentina</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span aria-hidden="true">☰</span> Menú
+      </button>
+    </div>
+    <nav class="main-nav container" id="main-nav" aria-label="Navegación principal">
+      <ul>
+            <li><a href="comision-directiva.html">Comisión Directiva</a></li>
+            <li><a href="horarios.html">Horarios de reuniones</a></li>
+            <li><a href="actas.html">Actas</a></li>
+            <li><a href="memoria-balance.html">Memoria y Balance</a></li>
+            <li><a href="proyectos.html">Proyectos</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="libro-diario.html">Libro diario de entradas y salidas</a></li>
+            <li><a href="reglamentos.html">Reglamentos</a></li>
+            <li><a href="avisos.html">Avisos y novedades</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="sumarse.html" aria-current="page">Sumarse a colaborar</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <p class="eyebrow">Participación</p>
+          <h1>Sumarse a colaborar</h1>
+          <p>Anotate como colaborador/a para participar en proyectos o acercar ideas y propuestas para la escuela.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-wrap">
+        <div class="note" style="margin-bottom:1.25rem;">
+          <p><strong>Planilla de colaboración:</strong> completá este formulario para registrar tu interés en participar en proyectos o acercar propuestas a la cooperadora.</p>
+        </div>
+
+        <form class="form-card" id="form-colaborar" novalidate>
+          <div class="form-section">
+            <h2>1. Proyectos en los que te gustaría participar</h2>
+            <p>Podés marcar uno o varios proyectos. Si preferís, también podés elegir la opción general o escribir una propuesta.</p>
+
+            <div class="field">
+              <span class="field-label">Proyectos vigentes</span>
+              <div class="check-group" id="lista-proyectos" aria-label="Proyectos vigentes">
+                <!-- Se cargan desde data/proyectos.json -->
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="check-item check-item-destacado" for="proyecto-todos">
+                <input type="checkbox" id="proyecto-todos" name="proyecto-todos" value="Cualquiera / Todos">
+                <span><strong>Cualquiera / Todos</strong> (quiero colaborar donde haga falta)</span>
+              </label>
+            </div>
+
+            <div class="field">
+              <label for="ideas">Ideas / propuestas / otros</label>
+              <textarea id="ideas" name="ideas" maxlength="2000" rows="5" placeholder="Contanos tu idea, propuesta o en qué te gustaría ayudar..." aria-describedby="contador-ideas ideas-error"></textarea>
+              <span id="contador-ideas" class="contador" aria-live="polite">0 / 2000 caracteres</span>
+              <span id="ideas-error" class="error-msg" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2>2. Tus datos</h2>
+            <p>Completá tus datos de contacto. El nombre y apellido es obligatorio.</p>
+
+            <div class="field">
+              <label for="nombre">Nombre y apellido <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" required aria-required="true" aria-describedby="nombre-error" placeholder="Ej.: María Pérez">
+              <span id="nombre-error" class="error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="grado-turno">Grado y turno del niño/a</label>
+              <input type="text" id="grado-turno" name="grado-turno" placeholder="Ej.: 3° grado, turno mañana">
+              <span class="field-hint">Si sos familiar o responsable de un/a estudiante, indicá el grado y turno.</span>
+            </div>
+
+            <div class="field">
+              <label for="contacto">Teléfono o correo electrónico</label>
+              <input type="text" id="contacto" name="contacto" autocomplete="email" placeholder="Ej.: 341-1234567 o tunombre@correo.com">
+            </div>
+
+            <div class="field">
+              <label for="mensaje">Breve texto sobre tu colaboración</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contanos en qué proyecto te gustaría participar o cómo te gustaría colaborar."></textarea>
+            </div>
+          </div>
+
+          <p class="form-note"><span class="req">*</span> Campo obligatorio. Además del nombre, completá o seleccioná al menos un dato/proyecto más para poder enviar.</p>
+
+          <div id="form-estado" class="form-estado" aria-live="polite"></div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="btn-enviar">Enviar registro</button>
+            <button type="button" class="btn btn-outline" id="descargar-registros">Descargar planilla de colaboradores (CSV)</button>
+          </div>
+          <p class="form-note">Los registros se guardan en este navegador. Para reunirlos en el proyecto, descargá el CSV y guardalo en la carpeta <strong>Colaboradores</strong>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">Asociación Cooperadora</p>
+        <p>Escuela Bolivia N°610 · Rosario, Santa Fe, Argentina</p>
+      </div>
+      <div>
+        <p class="footer-title">Contacto</p>
+        <ul class="footer-links">
+          <li><a href="mailto:cooperadoraescuelabolivia@gmail.com">cooperadoraescuelabolivia@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Sitio institucional de la Asociación Cooperadora de la Escuela Bolivia N°610. Información pública para la comunidad educativa.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/sumarse.js"></script>
+</body>
+</html>
+
